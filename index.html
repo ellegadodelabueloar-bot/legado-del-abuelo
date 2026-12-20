@@ -1388,6 +1388,18 @@ html.navidad{--guirnalda:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%
 .nv-saludo span{display:block;margin-top:8px;font-family:var(--texto);font-size:1.05rem;color:#EDE2CC;opacity:.95}
 @media (max-width:700px){.navidad section.band::before{height:46px;background-size:144px 46px}.navidad .combo .wrap::before{width:100px;top:-38px}}
 </style>
+
+<style id="codigo-css">
+.cart-cod{margin:0 0 12px}
+.cart-cod label{display:block;font-family:var(--tipo);font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;color:var(--tinta);opacity:.8;margin-bottom:6px}
+.cart-cod .cc-fila{display:flex;gap:8px}
+.cart-cod input{flex:1;min-width:0;padding:10px 12px;border:1px solid rgba(61,33,22,.3);border-radius:10px;background:#fff;color:var(--tinta);font:600 .95rem var(--texto);letter-spacing:.04em;text-transform:uppercase}
+.cart-cod input[readonly]{background:#F1E7D0;border-style:dashed}
+.cart-cod .cc-btn{flex:none;padding:0 16px;border:0;border-radius:10px;background:var(--tinta);color:#F3EAD6;font:700 .82rem var(--tipo);letter-spacing:.06em;text-transform:uppercase;cursor:pointer}
+.cart-cod .cc-msg{margin:7px 0 0;font-size:.82rem;line-height:1.3;color:var(--tinta);opacity:.85}
+.cart-cod .cc-msg.ok{color:#1F6B3A;opacity:1}
+.cart-cod .cc-msg.mal{color:#9B1C1C;opacity:1}
+</style>
 </head>
 <body>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" style="position:absolute;width:0;height:0;overflow:hidden" aria-hidden="true" xmlns:c2pa="http://c2pa.org/manifest"><metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTpkN2ZmNThmZS1mMDNkLTQ5ODgtOTdiNC03NjMwYjUyYmEyMWYAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaLj+7kXbZjNR2zEe0O+sIQEAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDowM2MwYzBkMC03YzRhLTQxNDMtYTEwYy0xN2ZkNTA4NjM3Y2FscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoe+RUUSZQKExMJ9Rz5MsKnAAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggzQZJGzLjS3Q29hE+YboWYHF2kfeUFW/u8UjcK2VrpwykZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaLFM7FlXhuT5YqFz9jlETpUAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRNAAAAAAAAAAAAAAAAAGRoYXNoWCAXwZDU0/j6MdAc7N5e7CXI+peDIMM7vfFdLFtRX+dTV2RuYW1lbmp1bWJmIG1hbmlmZXN0amV4Y2x1c2lvbnOBomVzdGFydBjgZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOmQ3ZmY1OGZlLWYwM2QtNDk4OC05N2I0LTc2MzBiNTJiYTIxZi9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOmM0ZTBmYjg3LWE0ZGItNDQ3Yy05MGFiLWVmNGE4MTM3NzBjNnJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCDNBkkbMuNLdDb2ET5huhZgcXaR95QVb+7xSNwrZWunDKJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggyaXWNCfTgInvhHRSvS15cFZ2EICJcMdh3rdtkiKEjy6iY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFgg1WxPF/jCY2JAoqSfO8W5MwPHlnVeZppIaNiaDzIadwd0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQCetUnZ39oT+s6i2L1h3WJlP78h1UHgu4od1l2RW6KqRGaUe7fItluTYODRHgn/yVofDQIWqzHCaYIdi9460L8I=</c2pa:manifest></metadata><defs>
@@ -1831,6 +1843,11 @@ html.navidad{--guirnalda:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%
   <header><h3>Tu pedido</h3><button type="button" class="x" id="drawerX" aria-label="Cerrar">×</button></header>
   <div class="lista" id="cartLista"></div>
   <div class="pie">
+    <div class="cart-cod" id="cartCod">
+      <label for="cartCodigo">¿Tenés un código de descuento?</label>
+      <div class="cc-fila"><input id="cartCodigo" type="text" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="Escribilo acá"><button type="button" class="cc-btn" id="cartCodigoBtn">Aplicar</button></div>
+      <p class="cc-msg" id="cartCodigoMsg" hidden></p>
+    </div>
     <p class="desc-linea" id="cartDesc" hidden></p>
     <div class="total"><small>TOTAL</small><b id="cartTotal">$0</b></div>
     <p class="envio-q"><svg class="camion" viewBox="0 0 24 24" aria-hidden="true"><path d="M1.6 5.6h12.2v9.8H1.6z" fill="currentColor"/><path d="M14.2 8.4h3.9l3.1 3.3v3.7h-7z" fill="currentColor" opacity=".8"/><circle cx="7" cy="17.4" r="2.2" fill="currentColor"/><circle cx="17.4" cy="17.4" r="2.2" fill="currentColor"/><circle cx="7" cy="17.4" r=".8" fill="#0C2716"/><circle cx="17.4" cy="17.4" r=".8" fill="#0C2716"/></svg><span><b>Envío gratis</b> si sos de Quilmes</span></p>
@@ -2114,6 +2131,62 @@ var ASSET={};function A(p){return ASSET[p]||p;}
     pctAnterior = pct;
   }
   function pctTxt(p){ return Math.round(p * 100) + "%"; }
+  /* ---------- código de descuento: 10%, una vez por persona (mail o teléfono) ---------- */
+  var CODIGOS = { "LEGADONAVIDENO": { nombre: "LEGADONAVIDE\u00D1O", pct: .10 } };
+  var codigoAct = null, codigoEstado = "", codigoEnUso = null, codigoAviso = "", codTimer = 0, codVer = 0;
+  function claveCodigo(s){ return String(s || "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[^A-Za-z0-9]/g, "").toUpperCase(); }
+  try { var gcod = claveCodigo(localStorage.getItem("lda-codigo")); if (CODIGOS[gcod]) codigoAct = { clave: gcod, nombre: CODIGOS[gcod].nombre, pct: CODIGOS[gcod].pct }; } catch (e) {}
+  function datosCodigo(){
+    var m = ($("#cdMail").value || "").trim() || ($("#mdMail") ? ($("#mdMail").value || "").trim() : "");
+    var t = ($("#cdTel").value || "").replace(/\D/g, "") || ($("#mdTel") ? ($("#mdTel").value || "").replace(/\D/g, "") : "");
+    return { m: m, t: t };
+  }
+  function validarCodigoServidor(){
+    if (!codigoAct || !PEDIDOS_URL) return;
+    var d = datosCodigo();
+    if (!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(d.m) || d.t.length < 6){ codigoEstado = ""; paintCart(); return; }
+    var id = ++codVer; codigoEstado = "verificando"; pintarCodigo();
+    var url = PEDIDOS_URL + "?accion=validar&codigo=" + encodeURIComponent(codigoAct.clave) + "&email=" + encodeURIComponent(d.m.toLowerCase()) + "&tel=" + encodeURIComponent(d.t);
+    fetch(url).then(function(r){ return r.json(); }).then(function(j){
+      if (id !== codVer) return;
+      codigoEstado = (j && j.ok === false && j.motivo === "usado") ? "usado" : "ok";
+      paintCart();
+    }).catch(function(){ if (id !== codVer) return; codigoEstado = ""; paintCart(); });
+  }
+  function programarValidacion(){ clearTimeout(codTimer); if (codigoAct) codTimer = setTimeout(validarCodigoServidor, 700); }
+  function pintarCodigo(){
+    var inp = $("#cartCodigo"), msg = $("#cartCodigoMsg"), btn = $("#cartCodigoBtn");
+    if (!inp) return;
+    if (codigoAct){ inp.value = codigoAct.nombre; inp.readOnly = true; btn.textContent = "Quitar"; }
+    else { inp.readOnly = false; btn.textContent = "Aplicar"; }
+    var t = "", cls = "", r = resumir(cart);
+    if (codigoAviso){ t = codigoAviso; cls = "mal"; }
+    else if (codigoAct){
+      if (codigoEstado === "usado"){ t = "Este código ya se usó con ese mail o teléfono. Es una sola vez por persona."; cls = "mal"; }
+      else if (!r.n) t = "Código guardado. Sumá frascos para usarlo.";
+      else if (r.faltan) t = "El descuento se calcula cuando todos los frascos tienen precio.";
+      else if (!codigoEnUso) t = "Ya tenés un descuento mayor en este pedido, no se suman.";
+      else if (codigoEstado === "verificando") t = "Verificando tu código…";
+      else { t = "\u2713 " + pctTxt(codigoAct.pct) + " off aplicado. Se usa una sola vez por persona (lo confirmamos con tu mail y teléfono)."; cls = "ok"; }
+    }
+    msg.hidden = !t; msg.textContent = t; msg.className = "cc-msg" + (cls ? " " + cls : "");
+  }
+  function aplicarCodigoDeCampo(){
+    var inp = $("#cartCodigo");
+    if (codigoAct){
+      codigoAct = null; codigoEstado = ""; codigoAviso = ""; inp.value = "";
+      try { localStorage.removeItem("lda-codigo"); } catch (e) {}
+      paintCart(); return;
+    }
+    var k = claveCodigo(inp.value);
+    if (!k){ codigoAviso = "Escribí tu código para aplicarlo."; pintarCodigo(); return; }
+    if (!CODIGOS[k]){ codigoAviso = "Ese código no existe. Revisalo e intentá de nuevo."; pintarCodigo(); return; }
+    codigoAviso = ""; codigoEstado = "";
+    codigoAct = { clave: k, nombre: CODIGOS[k].nombre, pct: CODIGOS[k].pct };
+    try { localStorage.setItem("lda-codigo", k); } catch (e) {}
+    medir("codigo", "aplicado");
+    paintCart(); programarValidacion();
+  }
   try { var g = JSON.parse(localStorage.getItem("lda-pedido")); if (g) { FLAVORS.forEach(function(f){ cart[f.id] = +g[f.id] || 0; }); combosDeg = +g.combosDeg || 0; } } catch (e) {}
   FLAVORS.forEach(function(f){ if (f.agotado) cart[f.id] = 0; });
   function saveCart(){
@@ -2147,14 +2220,22 @@ var ASSET={};function A(p){return ASSET[p]||p;}
     lista.innerHTML = r.n ? "" : '<p class="vacio">Todavía no sumaste nada.</p>';
     FLAVORS.forEach(function(f){ if (cart[f.id]) lista.appendChild(fila(f, cart[f.id], function(d){ addToCart(f.id, d); }, "c")); });
     recalcDeg();
-    var desc = ahorroDeg();
-    $("#cartDesc").hidden = !desc;
-    if (desc) $("#cartDesc").innerHTML = "<span>" + combosDeg + " × Combo Degustación</span><span>− " + pesos(desc) + "</span>";
-    var totalFinal = (!r.faltan && desc) ? r.total - desc : null;
+    var desc = ahorroDeg(), descCod = 0, usaCod = false;
+    if (codigoAct && codigoEstado !== "usado" && !r.faltan && r.n){
+      descCod = Math.round(r.total * codigoAct.pct);
+      usaCod = descCod > desc;
+    }
+    codigoEnUso = usaCod ? codigoAct : null;
+    var descTot = usaCod ? descCod : desc;
+    $("#cartDesc").hidden = !descTot;
+    if (usaCod) $("#cartDesc").innerHTML = "<span>Código " + codigoAct.nombre + " (" + pctTxt(codigoAct.pct) + " off)</span><span>− " + pesos(descCod) + "</span>";
+    else if (desc) $("#cartDesc").innerHTML = "<span>" + combosDeg + " × Combo Degustación</span><span>− " + pesos(desc) + "</span>";
+    var totalFinal = (!r.faltan && descTot) ? r.total - descTot : null;
     $("#cartTotal").textContent = totalFinal !== null ? pesos(totalFinal) : precioTexto(r);
     $("#cartWa").dataset.base = (mensaje(cart,
-      "Quiero hacer este pedido:" + (combosDeg ? " (incluye " + combosDeg + " Combo Degustación con precio especial)" : ""),
+      "Quiero hacer este pedido:" + (usaCod ? " (con código " + codigoAct.nombre + ": " + pctTxt(codigoAct.pct) + " off)" : (combosDeg ? " (incluye " + combosDeg + " Combo Degustación con precio especial)" : "")),
       totalFinal !== null ? totalFinal : undefined));
+    pintarCodigo();
     sincroCarrito();
     if (!r.n) closeCart();
   }
@@ -2242,7 +2323,7 @@ var ASSET={};function A(p){return ASSET[p]||p;}
     var cuerpo = JSON.stringify({
       fecha: new Date(ahora).toLocaleString("es-AR", { timeZone: "America/Argentina/Buenos_Aires" }),
       nombre: d.n || "", domicilio: d.d || "", telefono: d.t || "", email: d.m || "",
-      pago: pagoSel || "", pedido: texto
+      pago: pagoSel || "", codigo: codigoEnUso ? codigoEnUso.nombre : "", pedido: texto
     });
     try {
       fetch(PEDIDOS_URL, { method: "POST", mode: "no-cors", keepalive: true,
@@ -2254,6 +2335,10 @@ var ASSET={};function A(p){return ASSET[p]||p;}
   });
 
   function cierrePago(){ return pagoSel ? "\n\n" + CIERRE[pagoSel] : ""; }
+  $("#cartCodigoBtn").addEventListener("click", aplicarCodigoDeCampo);
+  $("#cartCodigo").addEventListener("keydown", function(e){ if (e.key === "Enter"){ e.preventDefault(); aplicarCodigoDeCampo(); } });
+  $("#cartCodigo").addEventListener("input", function(){ if (codigoAviso){ codigoAviso = ""; pintarCodigo(); } });
+  document.addEventListener("input", function(e){ if (e.target && /^(cdMail|cdTel|mdMail|mdTel)$/.test(e.target.id)) programarValidacion(); });
   function pintarPago(){
     [].forEach.call(document.querySelectorAll(".pago-op"), function(b){
       var on = b.dataset.pago === pagoSel;
