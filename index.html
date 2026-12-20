@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="es">
+<html lang="es" class="navidad">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
@@ -1327,6 +1327,34 @@ img.ing{object-fit:contain;pointer-events:none;-webkit-user-select:none;user-sel
 .envio-q.dest-envio .camion{width:20px;height:20px;color:#6FE39A}
 @media (max-width:760px){ .envio-q.dest-envio{font-size:.72rem;padding:6px 11px} }
 </style>
+
+<style id="navidad-css">
+/* ===== NAVIDAD ===== (para sacarla: borrar class="navidad" del <html>) */
+html.navidad{--gorro:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%20100%2076%27%3E%3Cdefs%3E%3ClinearGradient%20id%3D%27g%27%20x1%3D%270%27%20y1%3D%270%27%20x2%3D%270%27%20y2%3D%271%27%3E%3Cstop%20offset%3D%270%27%20stop-color%3D%27%23F2483F%27%2F%3E%3Cstop%20offset%3D%271%27%20stop-color%3D%27%23B3151A%27%2F%3E%3C%2FlinearGradient%3E%3C%2Fdefs%3E%3Cpath%20d%3D%27M10%2056%20C%2012%2026%2032%206%2058%206%20C%2072%206%2084%2014%2090%2030%20C%2080%2024%2070%2026%2064%2034%20C%2060%2040%2064%2048%2092%2056%20Z%27%20fill%3D%27url(%23g)%27%20stroke%3D%27%238A0E13%27%20stroke-width%3D%271.6%27%20stroke-linejoin%3D%27round%27%2F%3E%3Ccircle%20cx%3D%2790%27%20cy%3D%2732%27%20r%3D%279%27%20fill%3D%27%23fff%27%20stroke%3D%27%23E3DBC8%27%20stroke-width%3D%271.5%27%2F%3E%3Crect%20x%3D%273%27%20y%3D%2749%27%20width%3D%2794%27%20height%3D%2721%27%20rx%3D%2710.5%27%20fill%3D%27%23fff%27%20stroke%3D%27%23E3DBC8%27%20stroke-width%3D%271.5%27%2F%3E%3C%2Fsvg%3E")}
+.logo-nav{position:relative;display:block;flex:none}
+.logo-nav .brandmark{display:block}
+.navidad .logo-nav::after{content:"";position:absolute;left:-3%;top:-33%;width:36%;aspect-ratio:100/76;
+  background:var(--gorro) center/contain no-repeat;transform:rotate(-12deg);pointer-events:none;z-index:2}
+.navidad .producto::after{content:"";position:absolute;left:50%;top:-15%;width:62%;aspect-ratio:100/76;
+  background:var(--gorro) center/contain no-repeat;transform:translateX(-54%) rotate(-5deg);pointer-events:none;z-index:6}
+.navidad .ficha .top{min-height:326px}
+.navidad .ficha .top::after{content:"";position:absolute;z-index:3;left:50%;bottom:224px;width:118px;aspect-ratio:100/76;
+  background:var(--gorro) center/contain no-repeat;transform:translateX(-56%) rotate(-5deg);pointer-events:none}
+.navidad .abuelo .p-frente::after{content:"";position:absolute;left:24%;top:-14%;width:45%;aspect-ratio:100/76;
+  background:var(--gorro) center/contain no-repeat;transform:rotate(-4deg);pointer-events:none}
+.navidad .abuelo .p-perfil::after{content:"";position:absolute;left:-6%;top:-10%;width:102%;aspect-ratio:100/76;
+  background:var(--gorro) center/contain no-repeat;transform:rotate(-6deg);pointer-events:none}
+.nv-luces{position:fixed;top:0;left:0;right:0;height:22px;z-index:72;pointer-events:none;display:flex;justify-content:space-between;overflow:hidden}
+.nv-luces::before{content:"";position:absolute;left:-2%;right:-2%;top:-4px;height:12px;border-bottom:2px solid #16301d;border-radius:0 0 50% 50%/0 0 100% 100%}
+.nv-luces i{position:relative;flex:none;width:8px;height:12px;margin-top:5px;border-radius:50% 50% 55% 55%/38% 38% 62% 62%;
+  background:var(--c);box-shadow:0 0 9px 2px var(--c);animation:nv-titila 1.8s ease-in-out infinite}
+.nv-luces i:nth-child(even){margin-top:9px}
+.nv-luces i::before{content:"";position:absolute;left:1.5px;top:-3px;width:5px;height:4px;background:#2a3a2c;border-radius:1px}
+@keyframes nv-titila{0%,100%{opacity:1}50%{opacity:.35}}
+.nv-nieve{position:fixed;inset:0;z-index:66;pointer-events:none}
+@media (max-width:700px){.nv-luces i:nth-child(even){display:none}.nv-luces i{margin-top:6px}}
+@media (prefers-reduced-motion:reduce){.nv-luces i{animation:none}}
+</style>
 </head>
 <body>
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" style="position:absolute;width:0;height:0;overflow:hidden" aria-hidden="true" xmlns:c2pa="http://c2pa.org/manifest"><metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTpkN2ZmNThmZS1mMDNkLTQ5ODgtOTdiNC03NjMwYjUyYmEyMWYAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaLj+7kXbZjNR2zEe0O+sIQEAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDowM2MwYzBkMC03YzRhLTQxNDMtYTEwYy0xN2ZkNTA4NjM3Y2FscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoe+RUUSZQKExMJ9Rz5MsKnAAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggzQZJGzLjS3Q29hE+YboWYHF2kfeUFW/u8UjcK2VrpwykZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaLFM7FlXhuT5YqFz9jlETpUAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRNAAAAAAAAAAAAAAAAAGRoYXNoWCAXwZDU0/j6MdAc7N5e7CXI+peDIMM7vfFdLFtRX+dTV2RuYW1lbmp1bWJmIG1hbmlmZXN0amV4Y2x1c2lvbnOBomVzdGFydBjgZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOmQ3ZmY1OGZlLWYwM2QtNDk4OC05N2I0LTc2MzBiNTJiYTIxZi9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOmM0ZTBmYjg3LWE0ZGItNDQ3Yy05MGFiLWVmNGE4MTM3NzBjNnJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCDNBkkbMuNLdDb2ET5huhZgcXaR95QVb+7xSNwrZWunDKJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggyaXWNCfTgInvhHRSvS15cFZ2EICJcMdh3rdtkiKEjy6iY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFgg1WxPF/jCY2JAoqSfO8W5MwPHlnVeZppIaNiaDzIadwd0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQCetUnZ39oT+s6i2L1h3WJlP78h1UHgu4od1l2RW6KqRGaUe7fItluTYODRHgn/yVofDQIWqzHCaYIdi9460L8I=</c2pa:manifest></metadata><defs>
@@ -1399,7 +1427,7 @@ img.ing{object-fit:contain;pointer-events:none;-webkit-user-select:none;user-sel
         </span>
       </div>
       <div class="topnav-row">
-        <svg class="brandmark" aria-label="Legado del Abuelo"><use href="#el-logo"/></svg>
+        <span class="logo-nav"><svg class="brandmark" aria-label="Legado del Abuelo"><use href="#el-logo"/></svg></span>
         <div class="pill" role="tablist" aria-label="Secciones">
           <button type="button" data-go="inicio" aria-current="true" aria-label="Volver al inicio" title="Volver al inicio"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.6 12 3.4l9 7.2"/><path d="M5.6 9.6V19a1.6 1.6 0 0 0 1.6 1.6h2.6v-5.4h4.4v5.4h2.6A1.6 1.6 0 0 0 18.4 19V9.6"/></svg><span class="et">Inicio</span></button>
           <button type="button" data-go="herencia" aria-label="Nuestra historia" title="Nuestra historia"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6.6C10.4 5.1 7.9 4.6 4 5.1v13.2c3.9-.5 6.4 0 8 1.5 1.6-1.5 4.1-2 8-1.5V5.1c-3.9-.5-6.4 0-8 1.5Z"/><path d="M12 6.6v13.2"/></svg><span class="et">Historia</span></button>
@@ -4060,6 +4088,52 @@ var ASSET={};function A(p){return ASSET[p]||p;}
     setInterval(pintar, 1000);
   })();
 
+})();
+</script>
+
+<script>
+(function(){
+  if (!document.documentElement.classList.contains("navidad")) return;
+  var COL = ["#ff3b30", "#ffd23f", "#2ee66b", "#3fa7ff"];
+  var luces = document.createElement("div");
+  luces.className = "nv-luces"; luces.setAttribute("aria-hidden", "true");
+  for (var i = 0; i < 56; i++){
+    var b = document.createElement("i");
+    b.style.setProperty("--c", COL[i % COL.length]);
+    b.style.animationDelay = ((i * 0.37) % 1.8).toFixed(2) + "s";
+    luces.appendChild(b);
+  }
+  document.body.appendChild(luces);
+
+  if (window.matchMedia && matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  var cv = document.createElement("canvas");
+  cv.className = "nv-nieve"; cv.setAttribute("aria-hidden", "true");
+  document.body.appendChild(cv);
+  var cx = cv.getContext("2d"), W = 0, H = 0, copos = [], t = 0;
+  function medir(){
+    W = cv.width = innerWidth; H = cv.height = innerHeight;
+    var n = Math.min(70, Math.round(W / 20));
+    while (copos.length < n) copos.push(nuevo(true));
+    copos.length = n;
+  }
+  function nuevo(inicio){
+    return { x: Math.random() * W, y: inicio ? Math.random() * H : -8, r: 1.2 + Math.random() * 2.6,
+             vy: 0.5 + Math.random() * 1.1, fase: Math.random() * 6.28, amp: 0.3 + Math.random() * 0.8 };
+  }
+  function paso(){
+    if (!document.hidden){
+      cx.clearRect(0, 0, W, H); t += 0.012;
+      cx.fillStyle = "rgba(255,255,255,.88)";
+      for (var i = 0; i < copos.length; i++){
+        var c = copos[i];
+        c.y += c.vy; c.x += Math.sin(t * 2 + c.fase) * c.amp;
+        if (c.y > H + 8){ copos[i] = nuevo(false); copos[i].x = Math.random() * W; continue; }
+        cx.beginPath(); cx.arc(c.x, c.y, c.r, 0, 6.2832); cx.fill();
+      }
+    }
+    requestAnimationFrame(paso);
+  }
+  medir(); addEventListener("resize", medir); requestAnimationFrame(paso);
 })();
 </script>
 </body>
